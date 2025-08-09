@@ -81,7 +81,16 @@ Wellness Synergy brings together fitness, nutrition, and mental wellness into a 
 
 ## Screenshots
 
-*Add screenshots here of your dashboard, analytics, and notification center for visual impact.*
+## Screenshots
+
+Dashboard View:
+
+![Dashboard](/public/Dashboard.png)
+
+Analytics Page:
+
+![Analytics](/public/Insights.png)
+
 
 ---
 
