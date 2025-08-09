@@ -52,7 +52,7 @@ Wellness Synergy brings together fitness, nutrition, and mental wellness into a 
     ```
 2. **Install dependencies:**  
     ```
-    cd frontend
+    cd Wellness_Project
     npm install
     cd ../backend
     npm install
@@ -62,10 +62,10 @@ Wellness Synergy brings together fitness, nutrition, and mental wellness into a 
 
 4. **Start frontend and backend servers:**  
     ```
-    cd frontend
+    cd Wellness_Synergy
     npm run dev
     cd ../backend
-    npm start
+    npm run dev
     ```
 
 ---
